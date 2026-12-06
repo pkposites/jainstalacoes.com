@@ -1030,7 +1030,7 @@ def hero(p):
     <div class="hero-actions">
       <a class="btn btn-primary btn-lg" href="{E(wa(p['wa_text']))}" target="_blank" rel="noopener">
         {WA_SVG.format(s=20)}
-        WhatsApp
+        {E(p.get('wa_label', 'WhatsApp'))}
       </a>
       <a class="btn btn-outline btn-lg" href="tel:+{PHONE}">
         {TEL_SVG}
@@ -1204,6 +1204,7 @@ def home_info_section():
     <p>A <strong>J.A Instalações</strong> é uma {E(PAGES['home']['about'])} que atende residências, prédios, condomínios e comércios em toda a Grande São Paulo, com atenção especial a bairros de alto padrão. Com um só contato você resolve problemas de <a href="/hidraulica/">hidráulica</a>, <a href="/eletrica/">elétrica</a> e <a href="/telhadista/">telhados</a>, com nota fiscal e garantia.</p>
     <p>Entre os serviços mais procurados estão <a href="/hidraulica/desentupimento/">desentupimento</a>, <a href="/hidraulica/deteccao-de-vazamentos/">detecção de vazamentos</a>, <a href="/eletrica/quadros-e-disjuntores/">quadros e disjuntores</a>, <a href="/telhadista/calhas-e-rufos/">calhas e rufos</a> e <a href="/telhadista/goteiras-e-infiltracoes/">goteiras e infiltrações</a>.</p>
     <div class="cross-links">
+      <a href="/marido-de-aluguel/">Marido de aluguel em São Paulo</a>
       <a href="/hidraulica/zona-sul/">Encanador na Zona Sul de São Paulo</a>
       <a href="/sobre/">Sobre a J.A Instalações</a>
       <a href="/areas-atendidas/">📍 Áreas atendidas</a>
@@ -1498,6 +1499,98 @@ def build_landing(key):
         out += cross_section(current)
     out += location_section() + footer(p, current) + page_config(p)
     write(p["path"], out)
+
+
+def build_handyman():
+    """Landing de pequenos reparos; usa o atendimento e a identidade já existentes."""
+    path = "marido-de-aluguel/"
+    current = "/" + path
+    canonical = SITE + current
+    name = "Marido de aluguel"
+    title = "Marido de aluguel em São Paulo | J.A Instalações"
+    desc = "Pequenos reparos e instalações em São Paulo: torneiras, tomadas, iluminação e manutenção. Envie sua lista e solicite orçamento pelo WhatsApp."
+    message = "Olá! Vim pela página de marido de aluguel da J.A Instalações. Meu bairro é ____ e preciso de ____."
+    p = inner_p(None, path=path, slug="marido-de-aluguel", body_class="page-home page-handyman",
+                title=title, description=desc, name=name, hero_img=True,
+                eyebrow="MANUTENÇÃO RESIDENCIAL · SÃO PAULO",
+                h1="Marido de aluguel em São Paulo para os pequenos reparos do dia a dia",
+                sub="Torneira pingando, tomada que parou de funcionar ou luminária para instalar? Mande sua lista e combine com a J.A. o que pode ser feito na mesma visita.",
+                badges=["📋 Orçamento antes de executar", "🧾 Nota fiscal e garantia conforme o serviço"],
+                marquee="Pequenos reparos · Instalações · Manutenção residencial em São Paulo",
+                wa_text=message, wa_label="Pedir orçamento pelo WhatsApp",
+                greeting="Olá! Vim pela página de marido de aluguel da J.A Instalações.",
+                options=["Marido de aluguel / lista de pequenos reparos", "Hidráulica", "Elétrica", "Outro reparo para avaliação"])
+    faq = [
+        ("Posso pedir vários reparos na mesma visita?", "Sim. Envie a lista completa e, se puder, fotos. A equipe confirma o que consegue reunir na visita e informa se algum item precisa de atendimento especializado."),
+        ("Quanto custa contratar um marido de aluguel?", "O orçamento depende dos itens, do acesso, dos materiais e do deslocamento. Antes de agendar, confirme se há custo de visita e o que está incluído."),
+        ("Preciso comprar as peças antes?", "Não compre sem confirmar. Envie uma foto e diga se você já tem as peças; a equipe combina o que será necessário."),
+        ("Quais regiões são atendidas?", 'A J.A. atende em São Paulo. Envie seu bairro para confirmar cobertura e agenda ou consulte as <a href="/areas-atendidas/">áreas atendidas</a>.'),
+    ]
+    register(current, name)
+    schemas = [
+        service_ld(name, desc, canonical, "HomeAndConstructionBusiness",
+                   area=[{"@type": "City", "name": "São Paulo"}],
+                   service_type="Pequenos reparos e manutenção residencial"),
+        breadcrumb_ld([("Início", SITE + "/"), (name, canonical)]),
+        faq_ld(faq),
+    ]
+    cards = """
+<section class="section" id="servicos">
+  <div class="container">
+    <h2>O que dá pra resolver?</h2>
+    <p class="section-sub">Junte os reparos da casa em uma única lista.</p>
+    <div class="areas">
+      <article class="area-card area-hid">
+        <div class="area-top"><div class="area-emoji" aria-hidden="true">🚿</div><div><p class="area-kicker">HIDRÁULICA</p><h3>Trocas e consertos</h3></div></div>
+        <div class="area-body"><p>Torneiras, sifões, registros e pequenos vazamentos aparentes. Se o problema estiver escondido, a equipe avalia o serviço adequado.</p><a href="/hidraulica/" class="area-link">Ver serviços de hidráulica →</a></div>
+      </article>
+      <article class="area-card area-ele">
+        <div class="area-top"><div class="area-emoji" aria-hidden="true">💡</div><div><p class="area-kicker">ELÉTRICA</p><h3>Tomadas e iluminação</h3></div></div>
+        <div class="area-body"><p>Troca de tomadas e interruptores, instalação de luminárias e verificação de pontos que deixaram de funcionar.</p><a href="/eletrica/" class="area-link">Ver serviços de elétrica →</a></div>
+      </article>
+      <article class="area-card area-tel">
+        <div class="area-top"><div class="area-emoji" aria-hidden="true">🛠️</div><div><p class="area-kicker">INSTALAÇÕES E AJUSTES</p><h3>Outros pequenos reparos</h3></div></div>
+        <div class="area-body"><p>Precisa fixar uma prateleira, instalar um suporte ou fazer outro ajuste? Envie uma foto e confirme a viabilidade antes de agendar.</p><a href="#contato" class="area-link">Consultar a equipe →</a></div>
+      </article>
+    </div>
+  </div>
+</section>"""
+    out = head(p, canonical, title, desc, schemas)
+    # Mantém os mesmos coletores e consentimento em produção, sem misturar a prévia.
+    out = out.replace('<!-- Google Consent Mode (default: negado até aceite) -->',
+                      '<template id="ja-handyman-production-tracking">\n<!-- Google Consent Mode (default: negado até aceite) -->', 1)
+    out = out.replace('<!-- End Lead Hub -->', """<!-- End Lead Hub -->
+</template>
+<script>
+if (location.hostname === "jainstalacoes.com" || location.hostname === "www.jainstalacoes.com") {
+  document.getElementById("ja-handyman-production-tracking").content.querySelectorAll("script").forEach(function (original) {
+    var script = document.createElement("script");
+    Array.prototype.forEach.call(original.attributes, function (attribute) {
+      script.setAttribute(attribute.name, attribute.value);
+    });
+    if (!original.src) script.text = original.text;
+    document.head.appendChild(script);
+  });
+}
+</script>""", 1)
+    out = re.sub(r'<!-- Google Tag Manager \(noscript\) -->.*?<!-- End Google Tag Manager \(noscript\) -->\n',
+                 '', out, count=1, flags=re.S)
+    out += header(current) + breadcrumbs([("Início", "/"), (name, current)])
+    out += '<main id="conteudo">' + hero(p) + cards
+    out += f"""
+<section class="section contact" id="contato">
+  <div class="container prose">
+    <h2>Mande a lista dos reparos pelo WhatsApp</h2>
+    <p>Informe o bairro, descreva o que precisa ser feito e, se puder, mande fotos. A J.A. confirma a disponibilidade e combina o orçamento antes da visita.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="{E(wa(message))}" target="_blank" rel="noopener">{WA_SVG.format(s=20)} Enviar minha lista</a>
+      <a class="btn btn-outline btn-lg cta-call" href="tel:+{PHONE}">{TEL_SVG} Ligar: {PHONE_FMT}</a>
+    </div>
+  </div>
+</section>"""
+    out += steps_section() + faq_section(faq) + cross_section(current) + '</main>'
+    out += lead_gate(p) + footer(p, current) + page_config(p)
+    write(path, out)
 
 
 def inner_p(vertical, **over):
@@ -2121,7 +2214,7 @@ def build_llms():
     def line(path, label):
         return f"- [{label}]({SITE}{path})"
     main = [("/", "Início"), ("/hidraulica/", "Hidráulica (encanador)"), ("/eletrica/", "Elétrica (eletricista)"),
-            ("/telhadista/", "Telhados (telhadista)"), ("/sobre/", "Sobre a J.A Instalações"),
+            ("/telhadista/", "Telhados (telhadista)"), ("/marido-de-aluguel/", "Marido de aluguel e pequenos reparos"), ("/sobre/", "Sobre a J.A Instalações"),
             ("/faq/", "Perguntas frequentes"), ("/contato/", "Contato e orçamento"),
             ("/areas-atendidas/", "Áreas atendidas"), ("/privacidade/", "Política de Privacidade")]
     deep = [(f"/{s['vertical']}/{s['slug']}/", s["name"]) for s in SERVICE_PAGES]
@@ -2180,6 +2273,7 @@ A política de privacidade está em {SITE}/privacidade/.
 if __name__ == "__main__":
     for k in PAGES:
         build_landing(k)
+    build_handyman()
     build_about_page()
     build_faq_page()
     build_contact_page()

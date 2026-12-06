@@ -171,10 +171,6 @@
   to = "/"
   status = 301
 [[redirects]]
-  from = "/marido-de-aluguel"
-  to = "/"
-  status = 301
-[[redirects]]
   from = "/pedreiros"
   to = "/"
   status = 301

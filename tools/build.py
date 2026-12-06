@@ -471,15 +471,16 @@ SERVICE_PAGES = [
     {
         "vertical": "telhadista", "slug": "calhas-e-rufos", "card": "Calhas e rufos",
         "name": "Calhas e rufos", "icon": "🪣",
-        "title": "Calhas e rufos em São Paulo | Instalação e limpeza | J.A Instalações",
-        "description": "Instalação, troca, limpeza e vedação de calhas, rufos e condutores em São Paulo, para evitar transbordamento e infiltração. Orçamento pelo WhatsApp.",
+        "title": "Instalação e limpeza de calhas e rufos em SP | J.A",
+        "description": "Calha transbordando ou rufo com infiltração? A J.A instala, limpa e veda calhas e rufos em São Paulo. Envie o bairro e fotos para orientar o orçamento.",
         "h1": "Calhas e rufos em São Paulo: instalação, troca, limpeza e vedação",
         "eyebrow": "Telhadista · Calhas e rufos",
         "sub": "A água da chuva escoando do jeito certo, sem transbordar nem infiltrar.",
         "wa_text": "Olá! Preciso de serviço de calhas e rufos.",
         "intro": [
             "As calhas recolhem a água da chuva que escorre pelo telhado e a conduzem até os condutores; os rufos fazem a vedação entre o telhado e paredes, platibandas ou outras estruturas. Quando algum desses elementos falha, a água transborda, escorre pela parede ou entra na construção.",
-            "A J.A Instalações cuida da instalação, troca, limpeza e vedação de calhas, rufos e condutores, garantindo que a água seja escoada sem transbordar ou infiltrar. A limpeza é especialmente útil quando folhas e sujeira acumulam e entopem o caminho da água.",
+            "Se a água sai pela borda da calha, a avaliação começa pelo caminho do escoamento: a calha, a saída e o condutor. Se a umidade aparece onde as telhas encontram a parede, vale verificar o rufo e sua vedação. Os dois sintomas podem aparecer juntos; limpar a calha não resolve um rufo solto.",
+            "Se puder, mande uma foto geral da fachada e outra do ponto onde aparece a água, ambas de um local seguro. Diga se começou após chuva forte ou se acontece em toda chuva. Não precisa subir no telhado para fazer o primeiro contato.",
         ],
         "when": [
             "A calha transborda em dias de chuva.",
@@ -541,9 +542,12 @@ REGIONS = [
         "travel": "A nossa base fica na Vila Gea, na própria Zona Sul, então é a região mais próxima de nós.",
         "hidraulica": {
             "lead": "Encanador com base na própria Zona Sul, para consertos, desentupimentos e vazamentos em casas e prédios.",
+            "seo_title": "Encanador na Zona Sul de SP | Vazamentos e reparos | J.A",
+            "seo_description": "Encanador na Zona Sul de SP para vazamentos, registros e ralos entupidos. Atendemos Moema, Brooklin, Campo Belo e região. Peça orçamento pelo WhatsApp.",
             "body": [
                 "A Zona Sul reúne casas térreas e sobrados em bairros residenciais, condomínios de prédios e áreas comerciais movimentadas. Como a nossa base fica na Vila Gea, é a região que está mais perto de nós quando você precisa de um encanador.",
                 "Em casas e sobrados, os problemas típicos envolvem torneiras e registros com defeito, caixas d'água e ralos entupidos; em prédios, vazamentos que aparecem no teto do vizinho de baixo ou em colunas de água. Conte o que está acontecendo e o endereço aproximado para orientarmos o melhor caminho.",
+                "No primeiro contato, diga se o problema afeta só uma torneira ou ralo, mais de um ponto ou outro apartamento. Essa diferença ajuda a orientar a visita. Em condomínio, informe também se há regras de acesso ao registro ou à área comum.",
             ],
         },
         "eletrica": {
@@ -1200,6 +1204,7 @@ def home_info_section():
     <p>A <strong>J.A Instalações</strong> é uma {E(PAGES['home']['about'])} que atende residências, prédios, condomínios e comércios em toda a Grande São Paulo, com atenção especial a bairros de alto padrão. Com um só contato você resolve problemas de <a href="/hidraulica/">hidráulica</a>, <a href="/eletrica/">elétrica</a> e <a href="/telhadista/">telhados</a>, com nota fiscal e garantia.</p>
     <p>Entre os serviços mais procurados estão <a href="/hidraulica/desentupimento/">desentupimento</a>, <a href="/hidraulica/deteccao-de-vazamentos/">detecção de vazamentos</a>, <a href="/eletrica/quadros-e-disjuntores/">quadros e disjuntores</a>, <a href="/telhadista/calhas-e-rufos/">calhas e rufos</a> e <a href="/telhadista/goteiras-e-infiltracoes/">goteiras e infiltrações</a>.</p>
     <div class="cross-links">
+      <a href="/hidraulica/zona-sul/">Encanador na Zona Sul de São Paulo</a>
       <a href="/sobre/">Sobre a J.A Instalações</a>
       <a href="/areas-atendidas/">📍 Áreas atendidas</a>
       <a href="/faq/">Perguntas frequentes</a>
@@ -1600,11 +1605,12 @@ def build_region_page(v, r):
     register("/" + path, f"{vp['noun']} {r['in']}")
     noun = vp["noun"]
     h1 = f"{noun} {r['in']}"
-    title = f"{h1} | J.A Instalações"
+    title = d.get("seo_title", f"{h1} | J.A Instalações")
     _ex = [x.strip() for x in re.split(r",| e ", re.sub(r"\([^)]*\)", "", r["examples"])) if x.strip()]
     description = f"{noun} {r['in']}: atendimento em {', '.join(_ex[:3])} e região. Orçamento pelo WhatsApp com a J.A Instalações."
     if len(description) > 155:
         description = f"{noun} {r['in']}: atendimento em {', '.join(_ex[:2])} e região. Orçamento pelo WhatsApp."
+    description = d.get("seo_description", description)
     p = inner_p(v, body_class=f"page-{v}", title=title, eyebrow=f"{noun} · {r['name']}", h1=h1, sub=d["lead"],
                 hero_icon=VERTICAL_ICON[v],
                 badges=["📍 Visita técnica sujeita a análise e deslocamento", "🧾 Nota fiscal e garantia", REVIEW_BADGE],
@@ -2098,8 +2104,13 @@ def build_robots():
 
 
 def build_sitemap():
+    # Only emit dates known to reflect material page changes, not the build date.
+    lastmod = {"/": "2026-12-06", "/hidraulica/zona-sul/": "2026-12-06",
+               "/telhadista/calhas-e-rufos/": "2026-12-06"}
     rows = "\n".join(
-        f"  <url>\n    <loc>{xml_escape(SITE + path)}</loc>\n    <lastmod>{BUILD_DATE}</lastmod>\n  </url>"
+        f"  <url>\n    <loc>{xml_escape(SITE + path)}</loc>\n"
+        + (f"    <lastmod>{lastmod[path]}</lastmod>\n" if path in lastmod else "")
+        + "  </url>"
         for path, _ in SITEMAP)
     out = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}\n</urlset>\n'
     (ROOT / "sitemap.xml").write_text(out, encoding="utf-8")

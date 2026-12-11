@@ -155,12 +155,12 @@ PAGES = {
     "home": {
         "path": "", "slug": "home", "body_class": "page-home",
         "title": "Eletricista, encanador e telhadista em São Paulo | J.A Instalações",
-        "description": "Serviços elétricos, hidráulicos e de telhados em São Paulo, SP. Atendimento rápido para residências, prédios e comércios. Solicite seu orçamento pelo WhatsApp.",
+        "description": "Eletricista, encanador e telhadista em São Paulo e Grande SP para casas, prédios e comércios. Nota fiscal e garantia. Peça seu orçamento pelo WhatsApp.",
         "schema_type": "HomeAndConstructionBusiness",
         "name": "Início",
         "eyebrow": "Elétrica · Hidráulica · Telhados",
-        "h1": "Seu problema, nossa solução: elétrica, hidráulica e telhado em São Paulo",
-        "sub": "Um só contato para cuidar da sua casa, prédio ou comércio. Atendimento rápido, nota fiscal e garantia.",
+        "h1": "Eletricista, encanador e telhadista em São Paulo",
+        "sub": "Seu problema, nossa solução: um só contato para cuidar da sua casa, prédio ou comércio. Atendimento rápido, nota fiscal e garantia.",
         "hero_img": True, "hero_icon": "",
         "badges": ["⚡ Atendimento 24h", "🧾 Nota fiscal e garantia", REVIEW_BADGE],
         "marquee": "Elétrica, hidráulica e telhados em toda grande São Paulo · Faça o seu orçamento hoje mesmo!",
@@ -174,7 +174,7 @@ PAGES = {
     },
     "hidraulica": {
         "path": "hidraulica/", "slug": "hidraulica", "body_class": "page-hidraulica",
-        "title": "Encanador em São Paulo | Desentupimento e caça-vazamento | J.A Instalações",
+        "title": "Encanador em São Paulo | Desentupimento e Vazamentos | J.A",
         "description": "J.A Instalações - Encanador profissional em São Paulo. Consertos urgentes, desentupimentos e detecção de vazamentos em residências e prédios. Atendimento via WhatsApp.",
         "schema_type": "Plumber",
         "name": "Hidráulica", "noun": "Encanador", "short": "hid",
@@ -199,7 +199,7 @@ PAGES = {
     "eletrica": {
         "path": "eletrica/", "slug": "eletrica", "body_class": "page-eletrica",
         "title": "Eletricista em São Paulo | Instalações e reparos | J.A Instalações",
-        "description": "J.A Instalações - Eletricista profissional em São Paulo. Instalações e reparos elétricos, tomadas, iluminação, quadros e disjuntores em residências, prédios e comércios. Atendimento via WhatsApp.",
+        "description": "Eletricista em São Paulo: instalações e reparos elétricos, tomadas, iluminação, quadros e disjuntores em casas, prédios e comércios. Orçamento pelo WhatsApp.",
         "schema_type": "Electrician",
         "name": "Elétrica", "noun": "Eletricista", "short": "ele",
         "eyebrow": "Eletricista de confiança em São Paulo",
@@ -222,8 +222,8 @@ PAGES = {
     },
     "telhadista": {
         "path": "telhadista/", "slug": "telhadista", "body_class": "page-telhadista",
-        "title": "Telhadista em São Paulo | Reparo de telhado, calhas e goteiras | J.A Instalações",
-        "description": "J.A Instalações - Telhadista em São Paulo. Reparo e troca de telhas, manutenção de telhados, calhas, rufos e infiltrações em residências, prédios e comércios. Atendimento via WhatsApp.",
+        "title": "Telhadista em São Paulo | Telhas, Calhas e Goteiras | J.A",
+        "description": "Telhadista em São Paulo: reparo e troca de telhas, manutenção de telhados, calhas, rufos, goteiras e infiltrações. Peça orçamento pelo WhatsApp.",
         "schema_type": "RoofingContractor",
         "name": "Telhados", "noun": "Telhadista", "short": "tel",
         "eyebrow": "Telhadista de confiança em São Paulo",
@@ -380,7 +380,7 @@ SERVICE_PAGES = [
         "vertical": "hidraulica", "slug": "encanador-urgente", "card": "Encanador urgente",
         "name": "Encanador urgente", "icon": "🚨",
         "title": "Encanador urgente 24h em São Paulo | J.A Instalações",
-        "description": "Encanador urgente 24 horas em São Paulo para vazamentos, entupimentos e problemas hidráulicos que não podem esperar. Peça atendimento pelo WhatsApp.",
+        "description": "Encanador urgente em São Paulo para vazamentos, entupimentos e urgências hidráulicas. Chame a J.A Instalações pelo WhatsApp e informe o bairro.",
         "h1": "Encanador urgente 24h em São Paulo: vazamentos e entupimentos que não podem esperar",
         "eyebrow": "Encanador · Atendimento 24 horas",
         "sub": "Atendimento 24 horas para problemas hidráulicos que não esperam. Chame pelo WhatsApp ou telefone.",
@@ -441,7 +441,7 @@ SERVICE_PAGES = [
     {
         "vertical": "eletrica", "slug": "instalacoes-e-reparos", "card": "Instalações e reparos",
         "name": "Instalações e reparos elétricos", "icon": "🔌",
-        "title": "Instalações e reparos elétricos em São Paulo | J.A Instalações",
+        "title": "Instalações Elétricas em São Paulo | Reparos e Fiação | J.A",
         "description": "Instalações elétricas, troca de fiação, novos pontos de energia, tomadas, interruptores, chuveiros e luminárias em São Paulo. Peça orçamento pelo WhatsApp.",
         "h1": "Instalações e reparos elétricos em São Paulo: fiação, pontos novos, tomadas e iluminação",
         "eyebrow": "Eletricista · Instalações e reparos",
@@ -471,8 +471,8 @@ SERVICE_PAGES = [
     {
         "vertical": "telhadista", "slug": "calhas-e-rufos", "card": "Calhas e rufos",
         "name": "Calhas e rufos", "icon": "🪣",
-        "title": "Instalação e limpeza de calhas e rufos em SP | J.A",
-        "description": "Calha transbordando ou rufo com infiltração? A J.A instala, limpa e veda calhas e rufos em São Paulo. Envie o bairro e fotos para orientar o orçamento.",
+        "title": "Troca e Instalação de Calhas e Rufos em SP | J.A Instalações",
+        "description": "Troca, instalação, limpeza e vedação de calhas e rufos em São Paulo. Envie o bairro e fotos pelo WhatsApp e receba orientação para o orçamento.",
         "h1": "Calhas e rufos em São Paulo: instalação, troca, limpeza e vedação",
         "eyebrow": "Telhadista · Calhas e rufos",
         "sub": "A água da chuva escoando do jeito certo, sem transbordar nem infiltrar.",
@@ -542,7 +542,7 @@ REGIONS = [
         "travel": "A nossa base fica na Vila Gea, na própria Zona Sul, então é a região mais próxima de nós.",
         "hidraulica": {
             "lead": "Encanador com base na própria Zona Sul, para consertos, desentupimentos e vazamentos em casas e prédios.",
-            "seo_title": "Encanador na Zona Sul de SP | Vazamentos e reparos | J.A",
+            "seo_title": "Encanador na Zona Sul de SP | J.A Instalações",
             "seo_description": "Encanador na Zona Sul de SP para vazamentos, registros e ralos entupidos. Atendemos Moema, Brooklin, Campo Belo e região. Peça orçamento pelo WhatsApp.",
             "body": [
                 "A Zona Sul reúne casas térreas e sobrados em bairros residenciais, condomínios de prédios e áreas comerciais movimentadas. Como a nossa base fica na Vila Gea, é a região que está mais perto de nós quando você precisa de um encanador.",
@@ -689,6 +689,8 @@ REGIONS = [
         },
         "telhadista": {
             "lead": "Telhadista na Grande São Paulo: telhados, calhas e rufos em condomínios de Alphaville, Granja Viana, ABC e região.",
+            "seo_title": "Telhadista na Grande SP: Telhas, Calhas e Goteiras | J.A",
+            "seo_description": "Telhadista na Grande São Paulo: reparo de telhas, calhas, rufos e goteiras em Alphaville, Tamboré, Aldeia da Serra e região. Orçamento pelo WhatsApp.",
             "body": [
                 "Casas grandes em condomínio têm telhados extensos, com muitas águas, calhas longas e rufos junto a platibandas. A J.A Instalações atende toda a Grande São Paulo com reparo e troca de telhas, manutenção preventiva, calhas, rufos e infiltrações.",
                 "Em Alphaville, Tamboré, Granja Viana, São Caetano do Sul, Santo André e demais cidades da região, informe pelo WhatsApp o endereço, o tipo de telha e onde aparece a goteira. A visita é sujeita à análise do caso e ao deslocamento.",
@@ -1105,6 +1107,8 @@ def service_details_section(key, p):
     for ic, t, short, txt in p["services"]:
         deep = deep_for_card(key, t)
         more = (f' <a href="/{key}/{deep["slug"]}/">Saiba mais sobre {E(deep["name"].lower())} →</a>' if deep else "")
+        if key == "eletrica" and deep and deep["slug"] == "instalacoes-e-reparos":
+            more = ' <a href="/eletrica/instalacoes-e-reparos/">instalações elétricas em São Paulo</a>'
         wa_link = wa(f"Olá! Gostaria de solicitar o serviço: {t}")
         items.append(f"""      <article class="service-detail">
         <h3><span aria-hidden="true">{ic}</span> {E(t)}</h3>
@@ -1165,22 +1169,22 @@ def areas_section():
     <h2>Um só contato. Várias soluções.</h2>
     <p class="section-sub">Escolha o serviço que o seu espaço precisa</p>
     <div class="areas">
-      <a class="area-card area-hid" href="/hidraulica/">
+      <article class="area-card area-hid">
         <div class="area-top"><div class="area-emoji">🚿</div><div><p class="area-kicker">Tudo no seu fluxo</p><h3>Encanadores</h3></div></div>
         <div class="area-body">
           <p>Vazamentos e imprevistos têm solução. Mais tranquilidade para a sua rotina.</p>
-          <ul><li>Encanador urgente</li><li>Desentupimentos</li><li>Detecção de vazamentos</li></ul>
-          <span class="area-link">Ver serviços de hidráulica →</span>
+          <ul><li><a href="/hidraulica/encanador-urgente/">encanador urgente</a></li><li>Desentupimentos</li><li>Detecção de vazamentos</li></ul>
+          <a class="area-link" href="/hidraulica/">Ver serviços de hidráulica →</a>
         </div>
-      </a>
-      <a class="area-card area-ele" href="/eletrica/">
+      </article>
+      <article class="area-card area-ele">
         <div class="area-top"><div class="area-emoji">⚡</div><div><p class="area-kicker">Energia com segurança</p><h3>Eletricistas</h3></div></div>
         <div class="area-body">
           <p>Da tomada que parou de funcionar à instalação elétrica. Cuidado em cada conexão.</p>
-          <ul><li>Instalações e reparos elétricos</li><li>Tomadas, interruptores e iluminação</li><li>Quadros e disjuntores</li></ul>
-          <span class="area-link">Ver serviços de elétrica →</span>
+          <ul><li><a href="/eletrica/instalacoes-e-reparos/">instalações e reparos elétricos</a></li><li>Tomadas, interruptores e iluminação</li><li>Quadros e disjuntores</li></ul>
+          <a class="area-link" href="/eletrica/">Ver serviços de elétrica →</a>
         </div>
-      </a>
+      </article>
       <a class="area-card area-tel" href="/telhadista/">
         <div class="area-top"><div class="area-emoji">🏠</div><div><p class="area-kicker">Proteção de cima a baixo</p><h3>Telhadistas</h3></div></div>
         <div class="area-body">
@@ -1200,7 +1204,7 @@ def home_info_section():
     return f"""
 <section class="section home-info">
   <div class="container prose">
-    <h2>Eletricista, encanador e telhadista em São Paulo</h2>
+    <h2>Elétrica, hidráulica e telhados em um só lugar</h2>
     <p>A <strong>J.A Instalações</strong> é uma {E(PAGES['home']['about'])} que atende residências, prédios, condomínios e comércios em toda a Grande São Paulo, com atenção especial a bairros de alto padrão. Com um só contato você resolve problemas de <a href="/hidraulica/">hidráulica</a>, <a href="/eletrica/">elétrica</a> e <a href="/telhadista/">telhados</a>, com nota fiscal e garantia.</p>
     <p>Entre os serviços mais procurados estão <a href="/hidraulica/desentupimento/">desentupimento</a>, <a href="/hidraulica/deteccao-de-vazamentos/">detecção de vazamentos</a>, <a href="/eletrica/quadros-e-disjuntores/">quadros e disjuntores</a>, <a href="/telhadista/calhas-e-rufos/">calhas e rufos</a> e <a href="/telhadista/goteiras-e-infiltracoes/">goteiras e infiltrações</a>.</p>
     <div class="cross-links">
@@ -1785,6 +1789,9 @@ def build_neighborhood_page(n):
     title = f"{h1} | J.A Instalações"
     description = (f"Hidráulica, elétrica e telhados {in_} {n['name']}: atendimento 24h para casas, prédios e condomínios "
                    f"de alto padrão, com nota fiscal e garantia. Peça orçamento pelo WhatsApp.")
+    if n["slug"] == "alphaville":
+        title = "Eletricista, Encanador e Telhadista em Alphaville | J.A"
+        description = "Eletricista, encanador e telhadista em Alphaville para casas, prédios e condomínios. Nota fiscal e garantia. Peça orçamento pelo WhatsApp."
     wa_text = f"Olá! Preciso de atendimento {in_} {n['name']}."
     p = inner_p(None, body_class="page-home", title=title, eyebrow=f"Bairros · {n['name']}", h1=h1,
                 sub=f"Hidráulica, elétrica e telhados {in_} {n['name']}, com atendimento 24h, nota fiscal e garantia.",
@@ -1916,6 +1923,7 @@ def build_areas_page():
       <a href="/hidraulica/">🚿 Hidráulica</a>
       <a href="/eletrica/">⚡ Elétrica</a>
       <a href="/telhadista/">🏠 Telhados</a>
+      <a href="/marido-de-aluguel/">marido de aluguel em São Paulo</a>
       <a href="/faq/">Perguntas frequentes</a>
     </div>
   </div>
@@ -1992,6 +2000,7 @@ def build_about_page():
     <h2>Quem somos</h2>
     <p>A <strong>J.A Instalações</strong> é uma prestadora de serviços de elétrica, hidráulica e telhados que atende residências, prédios, condomínios e comércios em toda a Grande São Paulo, com atenção especial a bairros e condomínios de alto padrão. A ideia é simples: um só contato para resolver problemas da casa, do prédio ou do negócio, com atendimento rápido, nota fiscal e garantia.</p>
     <p>Atuamos em três frentes: <a href="/hidraulica/">hidráulica</a> (encanador, consertos, desentupimento e detecção de vazamentos), <a href="/eletrica/">elétrica</a> (instalações, reparos, tomadas, iluminação, quadros e disjuntores) e <a href="/telhadista/">telhados</a> (reparo e troca de telhas, manutenção, calhas, rufos, goteiras e infiltrações).</p>
+    <p>Para pequenos reparos e montagens, veja também o serviço de <a href="/marido-de-aluguel/">marido de aluguel em São Paulo</a>.</p>
   </div>
 </section>
 

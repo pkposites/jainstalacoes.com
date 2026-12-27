@@ -379,8 +379,8 @@ SERVICE_PAGES = [
     {
         "vertical": "hidraulica", "slug": "encanador-urgente", "card": "Encanador urgente",
         "name": "Encanador urgente", "icon": "🚨",
-        "title": "Encanador urgente 24h em São Paulo | J.A Instalações",
-        "description": "Encanador urgente em São Paulo para vazamentos, entupimentos e urgências hidráulicas. Chame a J.A Instalações pelo WhatsApp e informe o bairro.",
+        "title": "Encanador 24 horas em São Paulo | J.A Instalações",
+        "description": "Encanador 24 horas em São Paulo para cano estourado, vazamento forte ou entupimento urgente. Ligue ou chame a J.A Instalações no WhatsApp e informe o bairro.",
         "h1": "Encanador urgente 24h em São Paulo: vazamentos e entupimentos que não podem esperar",
         "eyebrow": "Encanador · Atendimento 24 horas",
         "sub": "Atendimento 24 horas para problemas hidráulicos que não esperam. Chame pelo WhatsApp ou telefone.",
@@ -490,11 +490,13 @@ SERVICE_PAGES = [
             "Imóvel sem calha, em que a água escorre direto pela fachada ou pelo quintal.",
         ],
         "how": [
-            "Para orientar a visita, informe pelo WhatsApp o bairro, o tipo de imóvel e onde percebe o problema (transbordo, mancha, goteira). A visita técnica é sujeita à análise do caso e ao deslocamento.",
+            "Para orientar o orçamento, informe pelo WhatsApp o bairro, o tipo de imóvel e onde percebe o problema (transbordo, mancha, goteira). Diga também se busca manutenção de uma calha existente, troca ou instalação nova. Em condomínio, informe se o acesso à cobertura depende de autorização da administração.",
         ],
         "faq": [
             ("Vocês instalam e limpam calhas?", "Sim: instalação, troca, limpeza e vedação de calhas, rufos e condutores."),
             ("Quando é um bom momento para revisar as calhas?", "Quando há acúmulo de folhas e sujeira, sinais de transbordo ou manchas na parede. A manutenção preventiva ajuda a evitar problemas maiores no futuro."),
+            ("A calha transborda mesmo depois da limpeza. O que pode ser?", "A saída ou o condutor podem estar obstruídos; inclinação, capacidade de escoamento e vedação também merecem avaliação. O transbordo, por si só, não indica que toda a calha precisa ser trocada."),
+            ("O que influencia o orçamento de calhas e rufos?", "O tipo de serviço, a extensão do trecho, o estado dos componentes, o acesso ao telhado e o deslocamento. Se houver peças danificadas, a avaliação distingue limpeza, vedação, reparo ou substituição."),
             ("Calha e rufo resolvem goteira?", "Podem ser a causa de infiltrações, mas também há outras origens, como telhas deslocadas. A visita identifica o ponto. Veja <a href=\"/telhadista/goteiras-e-infiltracoes/\">goteiras e infiltrações</a>."),
         ],
         "related": ["goteiras-e-infiltracoes"],
@@ -520,12 +522,15 @@ SERVICE_PAGES = [
             "Infiltração em lajes de cobertura ou em pontos de encontro entre telhado e parede.",
         ],
         "how": [
-            "Pelo WhatsApp, conte onde aparece a goteira ou a mancha, o bairro e o tipo de imóvel. Se possível, envie fotos para ajudar na orientação. A visita técnica é sujeita à análise do caso e ao deslocamento, e o orçamento é alinhado antes de começar.",
+            "Pelo WhatsApp, informe o bairro, o tipo de imóvel, onde a água aparece (teto, parede ou encontro com a cobertura) e se o problema surge durante a chuva ou continua depois. Se possível, envie fotos do interior e da cobertura vistas de um lugar seguro. Informe também se houve reparos anteriores.",
+            "Evite acessar a cobertura molhada. Se houver água perto de tomadas ou luminárias, não toque nos equipamentos. Em imóvel coletivo, avise a administração se a origem puder estar em área comum.",
         ],
         "faq": [
             ("Por que a goteira aparece longe de onde a água entra?", "A água pode correr por estruturas e lajes antes de aparecer. Por isso a visita busca a origem, que pode ser uma telha, a cumeeira, um rufo ou uma calha."),
             ("Atendem em dias de chuva?", "O atendimento a goteiras é pensado para quando elas aparecem. Chame pelo WhatsApp, descreva o que está acontecendo e avaliamos a urgência e como proceder."),
             ("Vocês trocam telhas?", "Sim, substituímos telhas quebradas, trincadas ou deslocadas e revisamos a cumeeira e o alinhamento."),
+            ("Como saber se a infiltração vem do telhado ou de um encanamento?", "Manchas que surgem ou pioram com a chuva ajudam a direcionar a investigação para a cobertura. Se a umidade persiste em tempo seco, uma tubulação também pode ser investigada. A origem precisa ser confirmada antes de executar o reparo. Conheça também nosso serviço de <a href=\"/hidraulica/deteccao-de-vazamentos/\">detecção de vazamentos</a>."),
+            ("Pintar a mancha de infiltração resolve?", "A pintura recupera o acabamento, mas não interrompe a entrada de água. Primeiro é preciso descobrir e corrigir a causa, deixar o local secar e avaliar o que precisa ser recuperado."),
         ],
         "related": ["calhas-e-rufos"],
     },
